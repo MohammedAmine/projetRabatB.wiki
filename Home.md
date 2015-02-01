@@ -1,1 +1,1 @@
-Welcome to the projetRabatB wiki!
+Home
